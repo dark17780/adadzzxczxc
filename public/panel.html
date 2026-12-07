@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>WorldAnti</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="css/estilos.css">
+<link rel="stylesheet" href="css/panel.css">
+</head>
+<body class="sala">
+<header><div class="wrap">
+  <a class="logo" href="panel.html">World<span>4</span>Anti</a>
+  <nav class="botones">
+    <a class="btn" href="#inicio">⌂ Home</a>
+    <a class="btn rojo" id="salir" href="auth/logout">Logout</a>
+  </nav>
+</div></header>
+
+<main class="wrap" id="inicio">
+  <div class="arriba">
+    <section class="caja marca">
+      <h2>¿Qué es WorldAnti?</h2>
+      <p>WorldAnti es una plataforma <b>versus semicompetitiva</b> para Left 4 Dead 2. Únete a una cola y compite en partidas <b>4v4</b>, <b>5v5</b> o <b>1v1</b> con nuestro sistema MMR.</p>
+    </section>
+    <section class="caja marca perfil" id="perfil">Cargando perfil…</section>
+  </div>
+
+  <div class="social">
+    <div>
+      <h2>Chat global</h2>
+      <div class="caja lista" id="chat" aria-live="polite"></div>
+      <form id="form">
+        <input id="texto" maxlength="200" autocomplete="off" placeholder="Escribe un mensaje…" aria-label="Mensaje">
+        <button class="enviar">Enviar</button>
+      </form>
+    </div>
+    <div>
+      <h2><i class="punto"></i>Online · <span id="total">0</span></h2>
+      <div class="caja lista" id="online"></div>
+    </div>
+  </div>
+
+  <h2>Matchmaking</h2>
+  <p class="dim" id="aviso" role="status"></p>
+  <div id="colas"></div>
+
+</main>
+<footer class="wrap">Proyecto universitario sin afiliación con Valve. Aún no hay servidores de juego conectados, por eso el MMR no cambia.</footer>
+<script src="js/panel.js"></script>
+<script src="js/particulas.js"></script>
+</body>
+</html>

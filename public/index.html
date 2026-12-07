@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>WorldAnti</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body class="portada">
+<video class="fondo" autoplay muted loop playsinline aria-hidden="true">
+  <source src="video/fondo.mp4" type="video/mp4">
+</video>
+<div class="velo"></div>
+<header><div class="wrap">
+  <a class="logo" href="index.html">World<span>Anti</span></a>
+  <nav><a href="#plataforma">La plataforma</a><a href="#modos">Modos</a><a href="#pasos">Cómo funciona</a></nav>
+</div></header>
+
+<main class="wrap">
+  <div class="hero">
+    <p class="kicker">Matchmaking competitivo · Left 4 Dead 2</p>
+    <h1>Partidas equilibradas entre jugadores que quieren competir</h1>
+    <p class="lead">WorldAnti es una plataforma web de emparejamiento para Left 4 Dead 2. Organiza partidas competitivas reuniendo jugadores según el modo de juego y la región de servidor elegida.</p>
+    <div class="acciones">
+      <a class="btn primary" id="login" href="auth/steam">Iniciar sesión con Steam</a>
+      <button type="button" class="btn" id="sonido" aria-pressed="false">🔇 Activar audio</button>
+      <label class="volumen">Volumen <input type="range" id="volumen" min="0" max="100" value="40"></label>
+    </div>
+    <p class="note" id="aviso">El acceso se realiza en el sitio oficial de Steam. WorldAnti nunca recibe tu contraseña.</p>
+  </div>
+
+  <section id="plataforma">
+    <h2>La plataforma</h2>
+    <p>El propósito de WorldAnti es ofrecer a la comunidad de Left 4 Dead 2 un entorno ordenado para disputar encuentros competitivos. En las salas públicas es habitual encontrar equipos desiguales, abandonos y diferencias de latencia. La plataforma busca reducir estos problemas mediante una cola por modo y región, y una clasificación basada en puntos MMR que refleje el desempeño de cada participante.</p>
+    <p>Cada usuario se identifica con su cuenta de Steam, por lo que no necesita crear una contraseña nueva. Desde su panel puede consultar su perfil, entrar a la cola, revisar la clasificación y ver el historial de sus encuentros.</p>
+  </section>
+
+  <section id="modos">
+    <h2>Modos de juego</h2>
+    <div class="modes">
+      <article><h3>1v1</h3><b>Duelo individual</b><p>Dos jugadores se enfrentan para medir puntería, movimiento y control de los infectados especiales. Indicado para practicar y evaluar el nivel personal.</p></article>
+      <article><h3>4v4</h3><b>Versus clásico</b><p>El formato competitivo tradicional: cuatro supervivientes contra cuatro infectados, que alternan roles. Exige comunicación y coordinación.</p></article>
+      <article><h3>5v5</h3><b>Versus ampliado</b><p>Cinco jugadores por equipo para encuentros más intensos. Requiere un servidor configurado para admitir participantes adicionales.</p></article>
+    </div>
+  </section>
+
+  <section id="pasos">
+    <h2>Cómo funciona</h2>
+    <ol>
+      <li><b>Identificación.</b> Inicia sesión con tu cuenta de Steam.</li>
+      <li><b>Selección.</b> Elige el modo de juego y la región del servidor.</li>
+      <li><b>Cola.</b> Espera a que se complete el número de jugadores del modo.</li>
+      <li><b>Encuentro.</b> Se asignan los equipos y el mapa de la partida.</li>
+    </ol>
+  </section>
+</main>
+<footer class="wrap">WorldAnti es un proyecto universitario sin afiliación con Valve. La cola, la clasificación y el historial usan datos de demostración.</footer>
+<script src="js/inicio.js"></script>
+<script src="js/sonido.js"></script>
+</body>
+</html>

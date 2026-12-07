@@ -1,0 +1,8 @@
+{
+  "name": "worldanti",
+  "version": "1.0.0",
+  "description": "Matchmaking competitivo para Left 4 Dead 2",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
